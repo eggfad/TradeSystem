@@ -1,0 +1,14 @@
+C:\Users\Захар\source\repos\TradeSystem\TradeSystem\obj\Debug\net10.0\TradeSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Захар\source\repos\TradeSystem\TradeSystem\obj\Debug\net10.0\TradeSystem.AssemblyInfoInputs.cache
+C:\Users\Захар\source\repos\TradeSystem\TradeSystem\obj\Debug\net10.0\TradeSystem.AssemblyInfo.cs
+C:\Users\Захар\source\repos\TradeSystem\TradeSystem\obj\Debug\net10.0\TradeSystem.csproj.CoreCompileInputs.cache
+C:\Users\Захар\source\repos\TradeSystem\TradeSystem\bin\Debug\net10.0\TradeSystem.exe
+C:\Users\Захар\source\repos\TradeSystem\TradeSystem\bin\Debug\net10.0\TradeSystem.deps.json
+C:\Users\Захар\source\repos\TradeSystem\TradeSystem\bin\Debug\net10.0\TradeSystem.runtimeconfig.json
+C:\Users\Захар\source\repos\TradeSystem\TradeSystem\bin\Debug\net10.0\TradeSystem.dll
+C:\Users\Захар\source\repos\TradeSystem\TradeSystem\bin\Debug\net10.0\TradeSystem.pdb
+C:\Users\Захар\source\repos\TradeSystem\TradeSystem\obj\Debug\net10.0\TradeSystem.dll
+C:\Users\Захар\source\repos\TradeSystem\TradeSystem\obj\Debug\net10.0\refint\TradeSystem.dll
+C:\Users\Захар\source\repos\TradeSystem\TradeSystem\obj\Debug\net10.0\TradeSystem.pdb
+C:\Users\Захар\source\repos\TradeSystem\TradeSystem\obj\Debug\net10.0\TradeSystem.genruntimeconfig.cache
+C:\Users\Захар\source\repos\TradeSystem\TradeSystem\obj\Debug\net10.0\ref\TradeSystem.dll
